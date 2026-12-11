@@ -1,8 +1,8 @@
 # Responsi Senior Project - Studi Kasus 1
 
-Nama : [NAMA]  
-NIU : [NIU]  
-Sesi : [SESI]  
+Nama : Ramzi Alfito Rizky
+NIU : 540550
+Sesi : Jumat Pagi Lab Dasar  
 Secret String : [SECRET_STRING]
 
 ## Checklist Responsi
